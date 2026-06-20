@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>PlasticPaper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌎 PlasticPaper</h1>
+    <h2>Separe corretamente os resíduos</h2>
+
+    <div class="painel">
+        Pontuação: <span id="pontos">0</span>
+    </div>
+
+    <div class="residuo" id="residuo"></div>
+
+    <div class="lixeiras">
+
+        <button data-tipo="organico">Orgânico</button>
+        <button data-tipo="reciclavel">Reciclável</button>
+        <button data-tipo="domestico">Doméstico</button>
+        <button data-tipo="hospitalar">Hospitalar</button>
+        <button data-tipo="industrial">Industrial</button>
+        <button data-tipo="eletronico">Eletrônico</button>
+        <button data-tipo="radioativo">Radioativo</button>
+
+    </div>
+
+</div>
+
+<!-- VITÓRIA -->
+<div id="vitoria" class="vitoria hidden">
+    <h1>🎉 Você venceu!</h1>
+    <button onclick="reiniciar()">Jogar novamente</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
